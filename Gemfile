@@ -55,5 +55,5 @@ group :development, :test do
   gem "ostruct"
 end
 
-gem "cucumber-rails", "~> 4.1", group: :test, require: false
+gem "cucumber-rails", "~> 4.2", group: :test, require: false
 gem "simplecov", group: :test, require: false
